@@ -1,0 +1,112 @@
+# Build outputs
+
+bin/
+obj/
+
+# User-specific files
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+
+.vs/
+*.vsp
+*.vspx
+*.sap
+
+# Rider / JetBrains
+
+.idea/
+
+# VS Code
+
+.vscode/
+
+# Logs
+
+*.log
+
+# OS generated files
+
+.DS_Store
+Thumbs.db
+
+# NuGet
+
+*.nupkg
+*.snupkg
+packages/
+.nuget/packages/
+
+# Test results
+
+TestResults/
+
+# Build artifacts
+
+*.cache
+*.pdb
+*.mdb
+
+# MAUI / Xamarin build artifacts
+
+*.apk
+*.aab
+*.ap_
+*.ipa
+*.xcarchive
+*.dSYM
+
+# Android
+
+*.keystore
+*.jks
+local.properties
+
+# iOS / Mac
+
+*.mobileprovision
+*.cer
+*.p12
+*.key
+*.entitlements
+
+# Windows
+
+*.appx
+*.appxbundle
+*.appxupload
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Coverage reports
+
+coverage/
+*.coverage
+*.coveragexml
+
+# Resharper
+
+_ReSharper*/
+*.DotSettings.user
+
+# Dotnet
+
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# MAUI platform intermediates
+
+Platforms/**/bin/
+Platforms/**/obj/
+
+# Generated files
+
+Generated/
