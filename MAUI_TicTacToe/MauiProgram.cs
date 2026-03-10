@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using MAUI_TicTacToe.Service;
+using MAUI_TicTacToe.ViewModel;
+using Microsoft.Extensions.Logging;
 
 namespace MAUI_TicTacToe
 {
@@ -15,8 +17,12 @@ namespace MAUI_TicTacToe
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
                 });
 
+            builder.Services.AddSingleton<IAlertService, AlertService>();
+            builder.Services.AddSingleton<GameViewModel>();
+            builder.Services.AddSingleton<MainPage>();
+
 #if DEBUG
-    		builder.Logging.AddDebug();
+            builder.Logging.AddDebug();
 #endif
 
             return builder.Build();
