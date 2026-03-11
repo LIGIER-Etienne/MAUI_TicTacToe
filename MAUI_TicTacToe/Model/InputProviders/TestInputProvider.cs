@@ -1,4 +1,4 @@
-﻿namespace MAUI_TicTacToe.InputProviders {
+﻿namespace MAUI_TicTacToe.Model.InputProviders {
     public class TestInputProvider :IInputProvider {
         private readonly Queue<string> _inputs = new();
 
