@@ -1,7 +1,7 @@
-﻿using MAUI_TicTacToe.Enums;
-using MAUI_TicTacToe.InputProviders;
+﻿using MAUI_TicTacToe.Model.Enums;
+using MAUI_TicTacToe.Model.InputProviders;
 
-namespace MAUI_TicTacToe.Players {
+namespace MAUI_TicTacToe.Model.Players {
     public class HumanPlayer :Player {
 
         private readonly IInputProvider inputProvider;

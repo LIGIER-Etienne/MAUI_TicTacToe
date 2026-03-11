@@ -1,4 +1,5 @@
-﻿using MAUI_TicTacToe.Service;
+﻿using MAUI_TicTacToe.Model.Service.Alert;
+using MAUI_TicTacToe.Model.Service.History;
 using MAUI_TicTacToe.ViewModel;
 using Microsoft.Extensions.Logging;
 
@@ -18,6 +19,8 @@ namespace MAUI_TicTacToe
                 });
 
             builder.Services.AddSingleton<IAlertService, AlertService>();
+            builder.Services.AddSingleton<IHistoryService, FakeHistoryService>(); // To use inMemory
+            // builder.Services.AddSingleton<IHistoryService, HistoryService>(); // To use database
             builder.Services.AddSingleton<GameViewModel>();
             builder.Services.AddSingleton<MainPage>();
 
