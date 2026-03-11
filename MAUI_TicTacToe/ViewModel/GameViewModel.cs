@@ -49,6 +49,7 @@ namespace MAUI_TicTacToe.ViewModel {
             if(Game.IsBotTurn() && gameState == GameState.InProgress) {
                 await Game.PlayBotMove();
                 UpdateCells();
+                gameState = Game.Board.GetGameState();
             }
 
             if(gameState != GameState.InProgress) {
