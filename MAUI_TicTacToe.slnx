@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="MAUI_TicTacToe/MAUI_TicTacToe.csproj" />
+  <Project Path="MAUI_TicTacToe_Test/MAUI_TicTacToe_Test.csproj" Id="06f45b45-930d-483d-96c7-30f7ae3ff5d1" />
 </Solution>

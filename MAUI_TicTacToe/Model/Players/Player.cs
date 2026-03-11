@@ -1,6 +1,6 @@
-﻿using MAUI_TicTacToe.Enums;
+﻿using MAUI_TicTacToe.Model.Enums;
 
-namespace MAUI_TicTacToe.Players {
+namespace MAUI_TicTacToe.Model.Players {
     public abstract class Player {
         public Symbol Symbol { get; }
 

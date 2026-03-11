@@ -1,6 +1,6 @@
-﻿using MAUI_TicTacToe.Enums;
+﻿using MAUI_TicTacToe.Model.Enums;
 
-namespace MAUI_TicTacToe;
+namespace MAUI_TicTacToe.Model;
 
 public static class MinMaxEngine {
     public static short[] BestMove(Board board, Symbol botSymbol) {

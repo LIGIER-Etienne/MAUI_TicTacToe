@@ -1,10 +1,10 @@
-﻿using MAUI_TicTacToe.Enums;
+﻿using MAUI_TicTacToe.Model.Enums;
 
-namespace MAUI_TicTacToe.Players;
+namespace MAUI_TicTacToe.Model.Players;
 
 public class BotPlayer(Board Board, Symbol symbol) :Player(symbol) {
     private readonly Board board = Board;
-    private static async Task Think() => await Task.Delay(1000);
+    private static async Task Think() => await Task.Delay(500);
 
     public override async Task<short[]> GetNextMoveAsync() {
         Console.WriteLine("Bot is playing");
