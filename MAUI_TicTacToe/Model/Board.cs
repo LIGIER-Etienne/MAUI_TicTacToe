@@ -1,6 +1,6 @@
-﻿using MAUI_TicTacToe.Enums;
+﻿using MAUI_TicTacToe.Model.Enums;
 
-namespace MAUI_TicTacToe;
+namespace MAUI_TicTacToe.Model;
 
 public class Board {
     public Symbol[,] Cells { get; private set; }
@@ -9,20 +9,6 @@ public class Board {
     public Board() {
         Cells = new Symbol[BOARD_SIZE, BOARD_SIZE];
         InitBoard();
-    }
-
-    public void DisplayBoard() {
-        Console.WriteLine();
-
-        for(int i = 0; i < BOARD_SIZE; i++) {
-            for(int j = 0; j < BOARD_SIZE; j++) {
-                Console.Write((char) Cells[i, j]);
-            }
-
-            Console.WriteLine();
-        }
-
-        Console.WriteLine();
     }
 
     public void InitBoard() {
